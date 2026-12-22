@@ -451,6 +451,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The highest-leverage start is an importe
 ruff check . && ruff format --check . && pyright && pytest
 ```
 
+## Author
+
+Built by [Andres Parra Arze](https://andresparraarze.pages.dev).
+
 ## License
 
 [Apache 2.0](LICENSE).
